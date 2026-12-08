@@ -135,4 +135,8 @@ A habilidade deve informar explicitamente quando um harness usa stubs. Um teste 
 
 ## Licença e contribuição
 
-Este repositório contém instruções para uso por agentes Manus. Sugestões de melhoria podem ser enviadas por issue ou pull request. Ao propor mudanças, inclua um caso de uso, o comportamento esperado e como a alteração foi validada.
+Este repositório e o conteúdo textual de `SKILL.md` estão licenciados sob a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). É permitido compartilhar a skill com atribuição adequada e link para a licença, mas não é permitido usá-la para fins comerciais nem distribuir versões modificadas sem autorização separada do titular dos direitos autorais. Consulte o arquivo [`LICENSE`](./LICENSE) para os termos aplicáveis.
+
+Copyright © 2026 Jhon migh.
+
+Sugestões de melhoria podem ser enviadas por issue ou pull request. O envio de uma contribuição não concede autorização para uso comercial nem altera as condições da licença. Ao propor mudanças, inclua um caso de uso, o comportamento esperado e como a alteração foi validada.
